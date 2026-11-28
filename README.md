@@ -1,38 +1,54 @@
-<div align="center">
-
 # Hello, I'm ChaoYv (CitriSnow)
 
-> 🇨🇳 Developer / Translator / Community Manager from China
-> *"My English expression is actually quite cringy, but I can't help it, that's just how my English is. Sorry."*
+**Developer / Translator / Community Manager from China**
 
-</div>
-
----
-
-### Tech Stack
-
-**Languages & Frameworks**
-
-![Haxe](https://img.shields.io/badge/Haxe-EA8220?style=for-the-badge&logo=haxe&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Preference Usage Ratio**
-
-![Haxe](https://img.shields.io/badge/Haxe-2%25-EA8220?style=flat-square&logo=haxe&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-82%25-2C2D72?style=flat-square&logo=lua&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-16%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
+*"My English expression is actually quite cringy, but I can't help it, that's just how my English is. Sorry."*
 
 ---
 
-### Languages
+## Tech Stack
 
-🇬🇧 **English**: Native (Natural, but almost forgetting it!!! 😅) <br>
-🇨🇳 **Chinese**: Mandarin / Daily Conversation (Non-native)
+### Languages & Frameworks
+
+<p align="left">
+  <a href="https://haxe.org" title="Haxe">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haxe/haxe-original.svg" width="40" height="40" alt="Haxe"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.lua.org/" title="Lua">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" width="40" height="40" alt="Lua"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/" title="TypeScript">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
+  </a>
+</p>
+
+### Preference Usage Ratio
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Haxe-2%25-EA8220?style=flat-square&logo=haxe&logoColor=white" alt="Haxe 2%"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Lua-82%25-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua 82%"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/TypeScript-16%25-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 16%"/>
+</p>
 
 ---
 
-### Projects & Contributions
+## Languages
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/HatScripts/circle-flags/flags/gb.svg" width="30" height="30" alt="English"/>
+  <strong>English</strong> (Native, but almost forgetting it!!! 😅)
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/HatScripts/circle-flags/flags/cn.svg" width="30" height="30" alt="Chinese"/>
+  <strong>Chinese</strong> (Mandarin / Daily Conversation, Non-native)
+</p>
+
+---
+
+## Projects & Contributions
 
 *   **TH2L**: Chinese Translation & Chinese Community Manager
 *   **Freak Engine**: API Translation & Chinese Community Manager
@@ -40,13 +56,16 @@
 
 ---
 
-### Find Me on the Internet
+## Find Me Around the Internet
 
-[![Bilibili](https://img.shields.io/badge/Bilibili-CitriSnow-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/1951803423)
+<p align="left">
+  <a href="https://space.bilibili.com/1951803423" title="Bilibili Profile">
+    <img src="https://cdn.jsdelivr.net/gh/SimpleIcons/simple-icons@latest/icons/bilibili.svg" width="40" height="40" alt="Bilibili"/>
+  </a>
+</p>
 
 ---
 
-### Let's Connect
+## Let's Connect
 
-*   **Email**: `3328621514@qq.com`
-*   **Discord**: (Add yours here if you have one)
+- **Email:** `3328621514@qq.com`
