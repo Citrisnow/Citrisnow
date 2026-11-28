@@ -56,7 +56,7 @@
 
 <p align="left">
   <a href="https://space.bilibili.com/1951803423" title="Bilibili Profile">
-    <img src="https://cdn.jsdelivr.net/gh/SimpleIcons/simple-icons@latest/icons/bilibili.svg" width="40" height="40" alt="Bilibili"/>
+    <img src="https://img.shields.io/badge/Bilibili-CitriSnow-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"/>
   </a>
 </p>
 
