@@ -9,7 +9,7 @@
 
 ---
 
-### 🛠 Tech Stack
+### Tech Stack
 
 **Languages & Frameworks**
 
@@ -46,7 +46,7 @@
 
 ---
 
-### 📫 Let's Connect
+### Let's Connect
 
 *   **Email**: `3328621514@qq.com`
 *   **Discord**: (Add yours here if you have one)
