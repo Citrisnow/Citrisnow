@@ -26,14 +26,32 @@
 
 ### Preference Usage Ratio
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Haxe-2%25-EA8220?style=flat-square&logo=haxe&logoColor=white" alt="Haxe 2%"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Lua-82%25-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua 82%"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/TypeScript-16%25-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 16%"/>
-</p>
+<div align="left" style="background-color: #0D1117; border: 1px solid #30363D; border-radius: 6px; padding: 16px; width: 350px;">
+  <h3 style="margin-top: 0; color: #C9D1D9; font-size: 16px;">Preference Usage</h3>
+  
+  <!-- 进度条 -->
+  <div style="display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin-bottom: 16px;">
+    <div style="background-color: #EA8220; width: 2%;"></div>     <!-- Haxe 2% -->
+    <div style="background-color: #2C2D72; width: 82%;"></div>    <!-- Lua 82% -->
+    <div style="background-color: #3178C6; width: 16%;"></div>    <!-- TS 16% -->
+  </div>
 
+  <!-- 图例 -->
+  <div style="display: flex; justify-content: space-between; color: #8B949E; font-size: 12px;">
+    <div style="display: flex; align-items: center;">
+      <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background-color: #EA8220; margin-right: 6px;"></span>
+      Haxe 2%
+    </div>
+    <div style="display: flex; align-items: center;">
+      <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background-color: #2C2D72; margin-right: 6px;"></span>
+      Lua 82%
+    </div>
+    <div style="display: flex; align-items: center;">
+      <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background-color: #3178C6; margin-right: 6px;"></span>
+      TS 16%
+    </div>
+  </div>
+</div>
 ---
 
 ## Languages
